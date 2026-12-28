@@ -404,6 +404,8 @@ body.motion-paused .site-grain::before,body.motion-paused .grain{animation-play-
   header #links { gap: 1px; }
 }
 </style>
+<link rel="stylesheet" href="contact-form.css?v=1">
+<script src="contact-form.js?v=1" defer></script>
 </head><body><div class="site-grain" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="arr" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -514,7 +516,7 @@ body.motion-paused .site-grain::before,body.motion-paused .grain{animation-play-
 <p class="label"><svg aria-hidden="true"><use href="#star"/></svg> Contact the studio</p>
 <h2>Let’s talk<br>projects<span>.</span></h2>
 <p>Tell us what you need and when you need it.<br> Share any references you have with your message.</p>
-<a class="cta" href="https://t.me/Stas_G13" data-brief="a project">Message us on Telegram <i><svg class="arrow" aria-hidden="true"><use href="#arr"/></svg></i></a>
+<div class="bk-contact-actions"><button type="button" class="cta" id="bk-open-inquiry" aria-haspopup="dialog">Start a project <i><svg class="arrow" aria-hidden="true"><use href="#arr"/></svg></i></button><a class="bk-telegram-link" href="https://t.me/Stas_G13" data-brief="a project">Message us on Telegram <svg class="arrow" aria-hidden="true"><use href="#arr"/></svg></a></div>
 </div></div>
 <div class="directory">
 <div class="mail"><p class="label">Project inquiries</p><div>
@@ -525,9 +527,32 @@ body.motion-paused .site-grain::before,body.motion-paused .grain{animation-play-
 <div><p class="label">Design</p><a href="#sites">Websites</a><a href="#brand">Brand identity</a><a href="#mascot">Mascots</a></div>
 <div><p class="label">Studio</p><a href="#clients">Clients</a><a href="https://t.me/Stas_G13">Telegram <svg class="arrow" aria-hidden="true"><use href="#arr"/></svg></a><a href="https://instagram.com/brandknight.design">Instagram <svg class="arrow" aria-hidden="true"><use href="#arr"/></svg></a></div>
 </div>
-<div class="base"><a class="brand" href="#top"><b>BRK</b>BrandKnight</a><span>© BrandKnight 2026</span><a href="#top">Back to top ↑</a></div>
+<div class="base"><a class="brand" href="#top"><b>BRK</b>BrandKnight</a><span>© BrandKnight 2026</span><a class="bk-privacy-link" href="privacy.html">Privacy Policy</a><a href="#top">Back to top ↑</a></div>
 </footer>
 </div>
+<dialog id="bk-inquiry-dialog" aria-labelledby="bk-inquiry-title">
+  <div class="bk-inquiry-shell">
+    <button type="button" class="bk-inquiry-close bk-inquiry-mobile-close" data-bk-close aria-label="Close inquiry">×</button>
+    <div class="bk-inquiry-brand">
+      <div class="bk-inquiry-mark"><b>BRK</b>BrandKnight</div>
+      <div><h2 id="bk-inquiry-title">LET’S <span>START.</span></h2><p>Tell us what you’re planning. We’ll take it from there.</p></div>
+      <svg class="bk-inquiry-graphic" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="48" cy="48" r="44"/><path d="M29 67 67 29M29 29h38v38"/></svg>
+    </div>
+    <div class="bk-inquiry-main">
+      <div class="bk-inquiry-top"><h3>Project inquiry</h3><button type="button" class="bk-inquiry-close" data-bk-close aria-label="Close inquiry">×</button></div>
+      <form class="bk-inquiry-form" data-endpoint="https://brandknight-inquiries.ngperm.workers.dev/" data-sitekey="0x4AAAAAAHF8KgP9CiOD_KG4" method="post">
+        <div class="bk-inquiry-fields">
+          <div class="bk-inquiry-field"><label for="bk-name">Your name</label><input id="bk-name" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2" maxlength="100"></div>
+          <div class="bk-inquiry-field"><label for="bk-email">Your email</label><input id="bk-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required maxlength="254"></div>
+          <div class="bk-inquiry-field is-message"><label for="bk-message">How can we help?</label><textarea id="bk-message" name="message" rows="5" placeholder="A few words about your project…" required minlength="10" maxlength="3000"></textarea></div>
+        </div>
+        <div class="bk-trap" aria-hidden="true"><label for="bk-website">Leave empty</label><input id="bk-website" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="bk-inquiry-bottom"><div class="bk-inquiry-verification"></div><p class="bk-inquiry-privacy">We'll use your details to respond to your inquiry. See our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p><button class="bk-inquiry-send" type="submit"><span>Send inquiry</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></i></button><p class="bk-inquiry-status" role="status" aria-live="polite"></p></div>
+      </form>
+      <div class="bk-inquiry-success" hidden><div class="bk-inquiry-success-mark" aria-hidden="true">✓</div><h3 tabindex="-1">Message received.</h3><p>Thanks for reaching out. We’ll get back to you by email.</p><button type="button" class="bk-inquiry-done" data-bk-close>Back to website</button></div>
+    </div>
+  </div>
+</dialog>
 <dialog id="modal" aria-labelledby="modalName">
 <div class="modalTop"><strong id="modalName"></strong><button class="close" aria-label="Close">×</button></div>
 <div id="big"></div>
