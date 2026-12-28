@@ -2,6 +2,18 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="robots" content="index,follow"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#070a0a">
 <title>BrandKnight — Design for Events &amp; Brands</title>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=116171392', 'ym');
+
+    ym(116171392, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
 <meta name="description" content="Independent creative studio for nightlife, music and brands. Animated posters, promotional videos, websites, visual identity and custom mascots.">
 <link rel="canonical" href="https://brandknight.site/">
 <meta property="og:url" content="https://brandknight.site/">
@@ -406,7 +418,9 @@ body.motion-paused .site-grain::before,body.motion-paused .grain{animation-play-
 </style>
 <link rel="stylesheet" href="contact-form.css?v=1">
 <script src="contact-form.js?v=1" defer></script>
-</head><body><div class="site-grain" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+</head><body>
+<noscript><div><img src="https://mc.yandex.ru/watch/116171392" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<div class="site-grain" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="arr" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="star" viewBox="0 0 60 60"><path fill="currentColor" d="M26 0h8v20L48 6l6 6-14 14h20v8H40l14 14-6 6-14-14v20h-8V40L12 54l-6-6 14-14H0v-8h20L6 12l6-6 14 14Z"/></symbol>
@@ -542,11 +556,11 @@ body.motion-paused .site-grain::before,body.motion-paused .grain{animation-play-
       <div class="bk-inquiry-top"><h3>Project inquiry</h3><button type="button" class="bk-inquiry-close" data-bk-close aria-label="Close inquiry">×</button></div>
       <form class="bk-inquiry-form" data-endpoint="https://brandknight-inquiries.ngperm.workers.dev/" data-sitekey="0x4AAAAAAHF8KgP9CiOD_KG4" method="post">
         <div class="bk-inquiry-fields">
-          <div class="bk-inquiry-field"><label for="bk-name">Your name</label><input id="bk-name" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2" maxlength="100"></div>
-          <div class="bk-inquiry-field"><label for="bk-email">Your email</label><input id="bk-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required maxlength="254"></div>
-          <div class="bk-inquiry-field is-message"><label for="bk-message">How can we help?</label><textarea id="bk-message" name="message" rows="5" placeholder="A few words about your project…" required minlength="10" maxlength="3000"></textarea></div>
+          <div class="bk-inquiry-field"><label for="bk-name">Your name</label><input id="bk-name" class="ym-disable-keys" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2" maxlength="100"></div>
+          <div class="bk-inquiry-field"><label for="bk-email">Your email</label><input id="bk-email" class="ym-disable-keys" name="email" type="email" autocomplete="email" placeholder="you@company.com" required maxlength="254"></div>
+          <div class="bk-inquiry-field is-message"><label for="bk-message">How can we help?</label><textarea id="bk-message" class="ym-disable-keys" name="message" rows="5" placeholder="A few words about your project…" required minlength="10" maxlength="3000"></textarea></div>
         </div>
-        <div class="bk-trap" aria-hidden="true"><label for="bk-website">Leave empty</label><input id="bk-website" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="bk-trap" aria-hidden="true"><label for="bk-website">Leave empty</label><input id="bk-website" class="ym-disable-keys" type="text" name="website" tabindex="-1" autocomplete="off"></div>
         <div class="bk-inquiry-bottom"><div class="bk-inquiry-verification"></div><p class="bk-inquiry-privacy">We'll use your details to respond to your inquiry. See our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p><button class="bk-inquiry-send" type="submit"><span>Send inquiry</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></i></button><p class="bk-inquiry-status" role="status" aria-live="polite"></p></div>
       </form>
       <div class="bk-inquiry-success" hidden><div class="bk-inquiry-success-mark" aria-hidden="true">✓</div><h3 tabindex="-1">Message received.</h3><p>Thanks for reaching out. We’ll get back to you by email.</p><button type="button" class="bk-inquiry-done" data-bk-close>Back to website</button></div>
